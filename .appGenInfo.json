@@ -1,0 +1,23 @@
+{
+  "generationParameters": {
+    "generationDate": "Thu Dec 17 2026 20:32:23 GMT-0300 (Brasilia Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://ndc-s4hana.opus-idc.com.br:8100/sap/opu/odata/sap/ZOV_WE_SRV",
+    "appName": "zovpc",
+    "appTitle": "App Gerenciar Ordens de Venda",
+    "appDescription": "App Gerenciar Ordens de Venda",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.114.0",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.34.0",
+    "template": "Basic V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
